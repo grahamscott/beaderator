@@ -68,7 +68,7 @@ run_claude() {
   local timestamp=$(date +%Y%m%d_%H%M%S)
   local log_file="$LOG_DIR/${EPIC_ID}_${issue_id}_${timestamp}.log"
 
-  $CLAUDE_CMD --print "$prompt" > "$log_file" 2>&1
+  $CLAUDE_CMD --print "$prompt" >> "$log_file" 2>&1
   local exit_code=$?
 
   if [[ $exit_code -ne 0 ]]; then
