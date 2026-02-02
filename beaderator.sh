@@ -8,7 +8,7 @@ set -euo pipefail
 # Configuration
 MAX_REVIEW_CYCLES=3
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-CLAUDE_CMD="${CLAUDE_CMD:-devx claude -- --dangerously-skip-permissions}"
+CLAUDE_CMD="${CLAUDE_CMD:-claude --dangerously-skip-permissions}"
 LOG_DIR="${LOG_DIR:-$SCRIPT_DIR/logs}"
 
 # Minimal output helpers

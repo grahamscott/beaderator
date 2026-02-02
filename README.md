@@ -25,13 +25,18 @@ flowchart TD
     P -->|Yes| Q[Manual review needed]
 ```
 
+## Dependencies
+
+- [beads](https://github.com/steveyegge/beads) - AI-native issue tracking
+- [superpowers](https://github.com/obra/superpowers) - Claude Code skills (recommended for TDD skill)
+
 ## Usage
 
 ```bash
 ~/beaderator/beaderator.sh <epic-id>
 ```
 
-## Requirements
+## Epic Requirements
 
 - Epic must have children: `bd create --parent=<epic> ...`
 - Children must block epic: `bd dep add <epic> <child>`
@@ -53,6 +58,6 @@ Output goes to `~/beaderator/logs/`. Check there if something fails.
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `CLAUDE_CMD` | `devx claude -- --dangerously-skip-permissions` | Claude invocation |
+| `CLAUDE_CMD` | `claude --dangerously-skip-permissions` | Claude invocation |
 | `LOG_DIR` | `~/beaderator/logs` | Log location |
 | `MAX_REVIEW_CYCLES` | `3` | Max outer loops |
